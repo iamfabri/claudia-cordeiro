@@ -4,7 +4,7 @@ name: Atualiza vídeos
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # every 6 hours (UTC)
+    - cron: "17 */6 * * *" # every 6 hours at :17 (UTC); the top of the hour is often delayed or dropped
   workflow_dispatch: # allows a manual run from the Actions tab
 
 permissions:
