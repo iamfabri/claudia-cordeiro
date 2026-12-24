@@ -1405,7 +1405,7 @@ a:focus-visible {
   .hero-grid,
   .about-grid,
   .schedule-wrapper {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .pillars-grid,
@@ -1441,5 +1441,27 @@ a:focus-visible {
 
   .shorts-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Small phones: long buttons wrap instead of pushing the page wider than the screen. */
+@media (max-width: 420px) {
+  .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .brand-text {
+    min-width: 0;
+  }
+
+  .brand-handle {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  h2 {
+    overflow-wrap: anywhere;
   }
 }
