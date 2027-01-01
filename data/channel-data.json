@@ -4,16 +4,27 @@
     "handle": "@claudiacordeirooficial3172",
     "channelId": "UC3mG0u4UdTtil7tAHAWMEmw"
   },
-  "lastUpdated": "2026-12-31T19:57:15+00:00",
+  "lastUpdated": "2027-01-01T19:57:51+00:00",
   "source": "youtube-rss",
   "items": [
+    {
+      "id": "wlZI-w9vWKE",
+      "title": "O médico disse que era o fim, mas minha mãe está aqui | Alzheimer",
+      "isShort": false,
+      "category": "vlogs",
+      "categoryLabel": "Vlogs & Casa",
+      "viewsCount": 53,
+      "publishedAt": "2027-01-01T02:59:56+00:00",
+      "url": "https://www.youtube.com/watch?v=wlZI-w9vWKE",
+      "inLatestFeed": true
+    },
     {
       "id": "ugKYOyXVby8",
       "title": "Como emagrecer rápido! Tomando PSYLLIUM!!! #emagrecer #emagrecerrápido #magra",
       "isShort": false,
       "category": "vlogs",
       "categoryLabel": "Vlogs & Casa",
-      "viewsCount": 73,
+      "viewsCount": 74,
       "publishedAt": "2026-12-23T22:03:21+00:00",
       "url": "https://www.youtube.com/watch?v=ugKYOyXVby8",
       "inLatestFeed": true
@@ -24,7 +35,7 @@
       "isShort": false,
       "category": "vlogs",
       "categoryLabel": "Vlogs & Casa",
-      "viewsCount": 734,
+      "viewsCount": 736,
       "publishedAt": "2026-12-18T07:13:43+00:00",
       "url": "https://www.youtube.com/watch?v=ZWLtJS_rl80",
       "inLatestFeed": true
@@ -35,7 +46,7 @@
       "isShort": false,
       "category": "vlogs",
       "categoryLabel": "Vlogs & Casa",
-      "viewsCount": 989,
+      "viewsCount": 991,
       "publishedAt": "2026-12-18T02:55:15+00:00",
       "url": "https://www.youtube.com/watch?v=OzovsOBHbi0",
       "inLatestFeed": true
@@ -46,7 +57,7 @@
       "isShort": true,
       "category": "shorts",
       "categoryLabel": "Shorts",
-      "viewsCount": 90,
+      "viewsCount": 91,
       "publishedAt": "2026-12-17T19:15:16+00:00",
       "url": "https://www.youtube.com/shorts/M3g0H0MVtGc",
       "inLatestFeed": true
@@ -57,7 +68,7 @@
       "isShort": true,
       "category": "shorts",
       "categoryLabel": "Shorts",
-      "viewsCount": 1245,
+      "viewsCount": 1246,
       "publishedAt": "2026-12-17T17:26:18+00:00",
       "url": "https://www.youtube.com/shorts/e7BA_CyCvQM",
       "inLatestFeed": true
@@ -68,7 +79,7 @@
       "isShort": false,
       "category": "vlogs",
       "categoryLabel": "Vlogs & Casa",
-      "viewsCount": 1280,
+      "viewsCount": 1442,
       "publishedAt": "2026-12-15T03:12:54+00:00",
       "url": "https://www.youtube.com/watch?v=OWVoxBh812s",
       "inLatestFeed": true
@@ -112,7 +123,7 @@
       "isShort": true,
       "category": "shorts",
       "categoryLabel": "Shorts",
-      "viewsCount": 1305,
+      "viewsCount": 1307,
       "publishedAt": "2026-11-22T21:35:39+00:00",
       "url": "https://www.youtube.com/shorts/3Utx9pR2Z2A",
       "inLatestFeed": true
@@ -170,7 +181,7 @@
       "viewsCount": 2037,
       "publishedAt": "2026-11-19T10:27:54+00:00",
       "url": "https://www.youtube.com/shorts/FXnjAQLlgWc",
-      "inLatestFeed": true
+      "inLatestFeed": false
     },
     {
       "id": "HrlF__qohyE",
